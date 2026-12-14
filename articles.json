@@ -1,0 +1,50 @@
+[
+ {
+  "id": "a1",
+  "title": "Bienvenue sur notre site",
+  "cat": "Actualité",
+  "date": "2026-12-11",
+  "img": "",
+  "body": "## Un nouvel espace pour vous informer\nCe site présente nos services et publie régulièrement des articles.\n\nConnectez-vous à l’espace administrateur pour ajouter, modifier ou supprimer vos propres articles."
+ },
+ {
+  "id": "a2",
+  "title": "Cinq habitudes pour mieux organiser sa semaine",
+  "cat": "Conseils",
+  "date": "2026-12-08",
+  "img": "",
+  "body": "## Commencer par l’essentiel\nChoisissez chaque lundi trois priorités. Tout le reste passe après.\n\n## Bloquer du temps\nRéservez des créneaux dans votre agenda pour le travail de fond, comme pour un rendez-vous.\n\n## Faire le point le vendredi\nQuinze minutes suffisent pour noter ce qui a avancé et ce qui doit changer.\n\nCet article est fictif : vous pouvez le supprimer depuis l’espace administrateur."
+ },
+ {
+  "id": "a3",
+  "title": "Comment choisir le bon outil numérique pour votre activité",
+  "cat": "Digital",
+  "date": "2026-12-04",
+  "img": "",
+  "body": "## Partir du besoin\nAvant de comparer des outils, écrivez ce que vous voulez améliorer : gagner du temps, vendre plus, mieux suivre vos clients.\n\n## Tester avant de payer\nLa plupart des outils offrent un essai. Utilisez-le sur un vrai cas pendant une semaine.\n\nCet article est fictif : vous pouvez le supprimer quand vous voulez."
+ },
+ {
+  "id": "a4",
+  "title": "Réussir sa première présentation client",
+  "cat": "Conseils",
+  "date": "2026-11-28",
+  "img": "",
+  "body": "## Connaître son public\nPosez-vous une question : que doit retenir votre client en sortant de la salle ?\n\n## Rester simple\nUne idée par diapositive, peu de texte, des exemples concrets.\n\n## S’entraîner à voix haute\nRépétez deux fois avec un chronomètre. Vous gagnerez en confiance.\n\nCet article est fictif."
+ },
+ {
+  "id": "a5",
+  "title": "Les erreurs à éviter quand on lance son projet",
+  "cat": "Entrepreneuriat",
+  "date": "2026-11-20",
+  "img": "",
+  "body": "## Vouloir tout faire seul\nS’entourer d’un mentor ou d’un partenaire fait gagner des mois.\n\n## Négliger les chiffres\nSuivez vos dépenses et vos ventes chaque semaine, même avec un simple tableau.\n\nCet article est fictif : supprimez-le depuis l’espace administrateur."
+ },
+ {
+  "id": "a6",
+  "title": "Notre méthode de travail en trois étapes",
+  "cat": "Actualité",
+  "date": "2026-11-12",
+  "img": "",
+  "body": "## Écouter\nNous commençons par comprendre votre situation et vos objectifs.\n\n## Proposer\nNous vous présentons un plan clair, avec des priorités et un calendrier.\n\n## Accompagner\nNous restons à vos côtés pour appliquer le plan et mesurer les résultats.\n\nCet article est fictif."
+ }
+]
